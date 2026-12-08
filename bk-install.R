@@ -259,7 +259,8 @@ gh_pkgs <- c(
   "ThinkR-open/prenoms",
   "ThinkR-open/shopping",
   "ThinkR-open/inca3",
-  "ThinkR-open/checkhelper"
+  "ThinkR-open/checkhelper",
+  "ColinFay/rfeel"
 )
 
 pkg_name <- function(x) {
